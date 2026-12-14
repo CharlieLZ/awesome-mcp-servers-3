@@ -24,11 +24,14 @@
 
 These servers aim to demonstrate MCP features and the TypeScript and Python SDKs.
 
+- **[DepthCarve](https://depthcarve.com/depth-map-api)** - True 16-bit CNC router and fiber/CO2 laser relief depth-map generator over Remote Streamable HTTP MCP (`https://depthcarve.com/api/mcp`) with OAuth 2.1.
 - **[Everything](https://github.com/modelcontextprotocol/servers/blob/main/src/everything)** - Reference / test server with prompts, resources, and tools
 - **[Fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** - Web content fetching and conversion for efficient LLM usage
 - **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** - Secure file operations with configurable access controls
+- **[FindWorkEmails](https://findworkemails.com/docs/mcp)** - Pay-as-you-go verified B2B corporate work email finder and live SMTP verifier over Remote Streamable HTTP MCP (`https://findworkemails.com/api/mcp`) with OAuth 2.1.
 - **[Git](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** - Tools to read, search, and manipulate Git repositories
 - **[Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** - Knowledge graph-based persistent memory system
+- **[SeedVR2](https://seedvr2.net/skill.md)** - Hosted 4K AI video restoration and upscaling Remote Streamable HTTP MCP server (`https://seedvr2.net/api/mcp`) with OAuth 2.1 and 0 GB local VRAM.
 - **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** - Dynamic and reflective problem-solving through thought sequences
 - **[Time](https://github.com/modelcontextprotocol/servers/blob/main/src/time)** - Time and timezone conversion capabilities
 
